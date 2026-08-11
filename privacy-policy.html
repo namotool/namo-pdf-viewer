@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAMO PDF Viewer - 개인정보처리방침 / Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; line-height: 1.7; max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; color: #222; }
+  h1 { font-size: 1.5rem; border-bottom: 2px solid #2563eb; padding-bottom: 10px; }
+  h2 { font-size: 1.15rem; margin-top: 2.2em; color: #1d4ed8; }
+  h3 { font-size: 1rem; margin-top: 1.4em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; }
+  .lang-toggle { margin-bottom: 24px; font-size: 0.9rem; }
+  .lang-toggle button { padding: 6px 14px; margin-right: 8px; border: 1px solid #2563eb; background: white; color: #2563eb; border-radius: 6px; cursor: pointer; }
+  .lang-toggle button.active { background: #2563eb; color: white; }
+  .lang-block.hidden { display: none; }
+  .effective-date { color: #666; font-size: 0.9rem; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  .todo { background: #fff7ed; border: 1px solid #fdba74; border-radius: 6px; padding: 10px 14px; font-size: 0.9rem; margin: 1em 0; }
+</style>
+</head>
+<body>
+
+<div class="lang-toggle">
+  <button id="btn-ko" class="active" onclick="showLang('ko')">한국어</button>
+  <button id="btn-en" onclick="showLang('en')">English</button>
+</div>
+
+<!-- ================= KOREAN ================= -->
+<div id="lang-ko" class="lang-block">
+
+<h1>NAMO PDF Viewer 개인정보처리방침</h1>
+<p class="effective-date">시행일: 2026년 8월 11일</p>
+
+<p>본 개인정보처리방침은 안드로이드 애플리케이션 <strong>NAMO PDF Viewer</strong>
+(패키지명: <code>com.namotools.pdfviewer</code>, 이하 "본 앱")의 정보 처리 방식을
+설명합니다. 본 앱은 개인 개발자가 제작 및 운영합니다.</p>
+
+<h2>1. 핵심 요약</h2>
+<ul>
+  <li>본 앱은 사용자가 여는 PDF 파일의 <strong>내용을 서버로 전송하지 않습니다.</strong>
+      모든 보기·편집·저장 작업은 사용자의 기기 안에서만 이루어집니다.</li>
+  <li>본 앱은 자체 서버를 운영하지 않으며, 사용자 계정 가입 기능이 없습니다.</li>
+  <li>광고 표시를 위해 Google AdMob SDK를 사용하며, 이 과정에서 광고 ID 등
+      일부 정보가 Google에 의해 처리됩니다(아래 3항 참고).</li>
+</ul>
+
+<h2>2. 앱이 자체적으로 수집하는 정보</h2>
+<p>본 앱 자체(개발자)는 서버로 전송되는 개인정보를 수집하지 않습니다.
+다음 정보는 오직 <strong>사용자의 기기 내부</strong>에만 저장되며 외부로 전송되지 않습니다.</p>
+<table>
+<tr><th>항목</th><th>목적</th><th>저장 위치</th></tr>
+<tr><td>열어본 문서 목록(최근 문서), 마지막으로 읽은 페이지</td><td>이어보기 기능 제공</td><td>기기 로컬 DB (Room)</td></tr>
+<tr><td>형광펜/메모 주석</td><td>주석 기능 제공</td><td>기기 로컬 DB (Room)</td></tr>
+<tr><td>앱 사용 시간(전면 광고 노출 빈도 계산용)</td><td>과도한 광고 노출 방지</td><td>기기 로컬 저장소 (DataStore)</td></tr>
+<tr><td>크래시 발생 시 진단 로그(발생 시각, 기기 모델, 스택트레이스)</td><td>오류 원인 파악</td><td>기기 로컬 파일. 외부로 자동 전송되지 않으며, 사용자가 직접 첨부해 제보하는 경우에만 개발자가 확인함</td></tr>
+</table>
+
+<h2>3. 제3자 서비스(Google AdMob / UMP)</h2>
+<p>본 앱은 광고 표시를 위해 Google의 <strong>AdMob</strong> SDK와, 사용자 동의 처리를
+위한 <strong>User Messaging Platform(UMP)</strong>를 사용합니다.
+Google은 광고 개인화 및 성과 측정을 위해 광고 식별자(Advertising ID) 등
+일부 정보를 자체 정책에 따라 처리할 수 있습니다.</p>
+<ul>
+  <li>Google의 개인정보 처리 방식: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+  <li>AdMob 관련 정책: <a href="https://support.google.com/admob/answer/6128543" target="_blank">https://support.google.com/admob/answer/6128543</a></li>
+</ul>
+<p>사용자는 앱 최초 실행 시 UMP를 통해 광고 개인화 동의 여부를 선택할 수 있으며(EEA/영국 등 해당 지역 사용자),
+기기 설정의 "광고 개인 최적화 선택 해제"를 통해서도 언제든 변경할 수 있습니다.</p>
+
+<h2>4. 권한(Permissions)</h2>
+<p>본 앱은 사용자가 지정한 PDF 파일에 접근하기 위한 최소한의 파일 접근 권한만 사용하며,
+연락처·위치·카메라 등 문서 보기/편집과 무관한 권한은 요청하지 않습니다.</p>
+
+<h2>5. 데이터 보관 및 삭제</h2>
+<p>기기 로컬에 저장된 최근 문서 목록, 주석, 크래시 로그는 앱을 삭제(제거)하면 함께 삭제됩니다.
+앱 내 설정에서도 개별적으로 최근 문서 기록을 삭제할 수 있습니다. 본 앱 개발자가 별도로
+보관하는 사용자 데이터는 없으므로 삭제 요청 절차가 별도로 필요하지 않습니다.</p>
+
+<h2>6. 아동의 개인정보</h2>
+<p>본 앱은 만 14세 미만 아동을 대상으로 설계되지 않았으며, 아동으로부터 의도적으로
+개인정보를 수집하지 않습니다.</p>
+
+<h2>7. 본 방침의 변경</h2>
+<p>본 방침은 법령 변경이나 앱 기능 추가에 따라 개정될 수 있으며, 개정 시 이 페이지의
+시행일이 갱신됩니다.</p>
+
+<h2>8. 문의처</h2>
+<p>개인정보 관련 문의사항은 아래 이메일로 연락해 주세요.</p>
+<p>이메일: <strong>[YOUR_EMAIL]</strong></p>
+
+<div class="todo">
+⚠️ 게시 전 확인: 위 <code>[YOUR_EMAIL]</code>을 실제 연락처 이메일로 교체하세요.
+</div>
+
+</div>
+
+<!-- ================= ENGLISH ================= -->
+<div id="lang-en" class="lang-block hidden">
+
+<h1>NAMO PDF Viewer Privacy Policy</h1>
+<p class="effective-date">Effective date: August 11, 2026</p>
+
+<p>This Privacy Policy explains how the Android application <strong>NAMO PDF Viewer</strong>
+(package name: <code>com.namotools.pdfviewer</code>, "the App") handles information.
+The App is developed and operated by an individual developer.</p>
+
+<h2>1. Summary</h2>
+<ul>
+  <li>The App <strong>does not transmit the content of your PDF files</strong> to any server.
+      All viewing, editing, and saving happens locally on your device.</li>
+  <li>The App does not operate its own backend server and has no user account/sign-up feature.</li>
+  <li>The App uses Google AdMob to display ads, which may process certain information
+      such as advertising identifiers (see Section 3).</li>
+</ul>
+
+<h2>2. Information the App Itself Stores</h2>
+<p>The developer does not collect personal information on any server.
+The following data stays <strong>only on your device</strong> and is never transmitted externally.</p>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Storage</th></tr>
+<tr><td>Recently opened documents, last-read page</td><td>Resume-reading feature</td><td>Local database (Room)</td></tr>
+<tr><td>Highlights / memo annotations</td><td>Annotation feature</td><td>Local database (Room)</td></tr>
+<tr><td>App usage duration (for interstitial ad frequency capping)</td><td>Preventing excessive ad exposure</td><td>Local storage (DataStore)</td></tr>
+<tr><td>Crash diagnostic log (timestamp, device model, stack trace)</td><td>Debugging crashes</td><td>Local file on device; not automatically transmitted. Reviewed by the developer only if the user voluntarily attaches it to a support request</td></tr>
+</table>
+
+<h2>3. Third-Party Services (Google AdMob / UMP)</h2>
+<p>The App uses Google's <strong>AdMob</strong> SDK to display ads, and the
+<strong>User Messaging Platform (UMP)</strong> to manage consent. Google may process
+certain data, such as your advertising ID, for ad personalization and measurement,
+in accordance with its own policies.</p>
+<ul>
+  <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+  <li>AdMob policies: <a href="https://support.google.com/admob/answer/6128543" target="_blank">https://support.google.com/admob/answer/6128543</a></li>
+</ul>
+<p>Users in applicable regions (e.g. EEA/UK) are shown a UMP consent dialog on first
+launch and can change ad personalization preferences at any time via device settings.</p>
+
+<h2>4. Permissions</h2>
+<p>The App only requests the minimal file-access permission needed to open PDF files
+the user selects. It does not request permissions unrelated to viewing/editing
+documents (e.g. contacts, location, camera).</p>
+
+<h2>5. Data Retention & Deletion</h2>
+<p>Locally stored recent-document history, annotations, and crash logs are removed
+when the App is uninstalled. Recent-document history can also be cleared from within
+the App's settings. Since the developer does not retain a separate copy of user data,
+no separate deletion-request process is needed.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>The App is not directed at children under 14 and does not knowingly collect
+personal information from children.</p>
+
+<h2>7. Changes to This Policy</h2>
+<p>This policy may be updated to reflect legal or feature changes. The effective
+date at the top of this page will be updated accordingly.</p>
+
+<h2>8. Contact</h2>
+<p>For privacy-related questions, please contact:</p>
+<p>Email: <strong>[YOUR_EMAIL]</strong></p>
+
+<div class="todo">
+⚠️ Before publishing: replace <code>[YOUR_EMAIL]</code> above with your real contact email.
+</div>
+
+</div>
+
+<script>
+function showLang(lang) {
+  document.getElementById('lang-ko').classList.toggle('hidden', lang !== 'ko');
+  document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+  document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+}
+</script>
+
+</body>
+</html>
