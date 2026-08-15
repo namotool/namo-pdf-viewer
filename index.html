@@ -32,7 +32,7 @@
 <div id="lang-ko" class="lang-block">
 
 <h1>NAMO PDF Viewer 개인정보처리방침</h1>
-<p class="effective-date">시행일: 2026년 8월 11일</p>
+<p class="effective-date">시행일: 2026년 8월 15일 (v1.1 개정: 문서 스캔 카메라 권한 조항 추가)</p>
 
 <p>본 개인정보처리방침은 안드로이드 애플리케이션 <strong>NAMO PDF Viewer</strong>
 (패키지명: <code>com.namotools.pdfviewer</code>, 이하 "본 앱")의 정보 처리 방식을
@@ -56,6 +56,7 @@
 <tr><td>형광펜/메모 주석</td><td>주석 기능 제공</td><td>기기 로컬 DB (Room)</td></tr>
 <tr><td>앱 사용 시간(전면 광고 노출 빈도 계산용)</td><td>과도한 광고 노출 방지</td><td>기기 로컬 저장소 (DataStore)</td></tr>
 <tr><td>크래시 발생 시 진단 로그(발생 시각, 기기 모델, 스택트레이스)</td><td>오류 원인 파악</td><td>기기 로컬 파일. 외부로 자동 전송되지 않으며, 사용자가 직접 첨부해 제보하는 경우에만 개발자가 확인함</td></tr>
+<tr><td>문서 스캔 시 촬영된 이미지 및 변환된 PDF</td><td>문서 스캔 기능 제공</td><td>기기 로컬 저장소(filesDir/scans). 서버 전송 없음</td></tr>
 </table>
 
 <h2>3. 제3자 서비스(Google AdMob / UMP)</h2>
@@ -71,8 +72,13 @@ Google은 광고 개인화 및 성과 측정을 위해 광고 식별자(Advertis
 기기 설정의 "광고 개인 최적화 선택 해제"를 통해서도 언제든 변경할 수 있습니다.</p>
 
 <h2>4. 권한(Permissions)</h2>
-<p>본 앱은 사용자가 지정한 PDF 파일에 접근하기 위한 최소한의 파일 접근 권한만 사용하며,
-연락처·위치·카메라 등 문서 보기/편집과 무관한 권한은 요청하지 않습니다.</p>
+<p>본 앱은 사용자가 지정한 PDF 파일에 접근하기 위한 최소한의 파일 접근 권한을 사용합니다.
+연락처·위치 등 문서 보기/편집과 무관한 권한은 요청하지 않습니다.</p>
+<p><strong>카메라 권한</strong>은 "문서 스캔" 기능(종이 문서를 촬영해 PDF로 변환하는 기능)을
+사용할 때만 요청됩니다. 촬영된 이미지와 그로부터 생성된 PDF는 기기 내부에만 저장되며,
+서버로 전송되거나 개발자·제3자에게 전달되지 않습니다. 카메라 권한은 스캔 기능을 사용하지
+않는 한 실제로 카메라를 구동하지 않으며, 언제든 기기 설정에서 권한을 철회할 수 있습니다
+(다만 그 경우 스캔 기능은 사용할 수 없습니다).</p>
 
 <h2>5. 데이터 보관 및 삭제</h2>
 <p>기기 로컬에 저장된 최근 문서 목록, 주석, 크래시 로그는 앱을 삭제(제거)하면 함께 삭제됩니다.
@@ -97,7 +103,7 @@ Google은 광고 개인화 및 성과 측정을 위해 광고 식별자(Advertis
 <div id="lang-en" class="lang-block hidden">
 
 <h1>NAMO PDF Viewer Privacy Policy</h1>
-<p class="effective-date">Effective date: August 11, 2026</p>
+<p class="effective-date">Effective date: August 15, 2026 (v1.1 update: added camera permission clause for document scan)</p>
 
 <p>This Privacy Policy explains how the Android application <strong>NAMO PDF Viewer</strong>
 (package name: <code>com.namotools.pdfviewer</code>, "the App") handles information.
@@ -121,6 +127,7 @@ The following data stays <strong>only on your device</strong> and is never trans
 <tr><td>Highlights / memo annotations</td><td>Annotation feature</td><td>Local database (Room)</td></tr>
 <tr><td>App usage duration (for interstitial ad frequency capping)</td><td>Preventing excessive ad exposure</td><td>Local storage (DataStore)</td></tr>
 <tr><td>Crash diagnostic log (timestamp, device model, stack trace)</td><td>Debugging crashes</td><td>Local file on device; not automatically transmitted. Reviewed by the developer only if the user voluntarily attaches it to a support request</td></tr>
+<tr><td>Photos captured for document scanning, and PDFs generated from them</td><td>Document scan feature</td><td>Local device storage (filesDir/scans). Never transmitted to a server</td></tr>
 </table>
 
 <h2>3. Third-Party Services (Google AdMob / UMP)</h2>
@@ -138,7 +145,13 @@ launch and can change ad personalization preferences at any time via device sett
 <h2>4. Permissions</h2>
 <p>The App only requests the minimal file-access permission needed to open PDF files
 the user selects. It does not request permissions unrelated to viewing/editing
-documents (e.g. contacts, location, camera).</p>
+documents (e.g. contacts, location).</p>
+<p><strong>Camera permission</strong> is requested only when using the "Document Scan"
+feature (photographing a paper document to convert it into a PDF). Captured images and
+the PDFs generated from them are stored only on the device and are never transmitted to
+a server or to the developer or any third party. The camera is not activated unless the
+scan feature is used, and the permission can be revoked at any time in device settings
+(the scan feature will simply be unavailable if revoked).</p>
 
 <h2>5. Data Retention & Deletion</h2>
 <p>Locally stored recent-document history, annotations, and crash logs are removed
